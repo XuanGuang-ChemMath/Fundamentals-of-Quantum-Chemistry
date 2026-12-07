@@ -7,4 +7,6 @@
 $$
 \hat H \Psi =E \Psi
 $$
-
+```math
+\hat H \Psi = E \Psi
+```
